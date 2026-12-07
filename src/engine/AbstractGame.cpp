@@ -54,6 +54,7 @@ int AbstractGame::runMainLoop() {
 		if (!paused) {
 			update();
 			updatePhysics();
+			particles->updateParticles();
 
 			gameTime += 0.016;	// 60 times a sec
 		}
