@@ -9,7 +9,7 @@
 #include "AudioEngine.h"
 #include "EventEngine.h"
 #include "PhysicsEngine.h"
-#include "custom/MyEngineSystem.h"
+#include "custom/ParticleSystem.h"
 #include "ResourceManager.h"
 #include "Timer.h"
 
@@ -23,8 +23,7 @@ class XCube2Engine {
 		std::shared_ptr<AudioEngine> audioInstance;
 		std::shared_ptr<EventEngine> eventInstance;
 		std::shared_ptr<PhysicsEngine> physicsInstance;
-
-        std::shared_ptr<MyEngineSystem> myEngineSystemInstance;
+        std::shared_ptr<ParticleSystem> particleInstance;
 
 		XCube2Engine();
 	public:
@@ -50,7 +49,7 @@ class XCube2Engine {
 		std::shared_ptr<AudioEngine> getAudioEngine() { return audioInstance; }
 		std::shared_ptr<EventEngine> getEventEngine() { return eventInstance; }
 		std::shared_ptr<PhysicsEngine> getPhysicsEngine() { return physicsInstance; }
-        std::shared_ptr<MyEngineSystem> getMyEngineSystem() { return myEngineSystemInstance; }
+        std::shared_ptr<ParticleSystem> getParticleSystem() { return particleInstance; }
 };
 
 typedef XCube2Engine XEngine;

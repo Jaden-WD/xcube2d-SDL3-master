@@ -20,7 +20,7 @@ MyGame::~MyGame() {
 }
 
 void MyGame::handleKeyEvents() {
-	int speed = 3;
+	int speed = 2;
 
 	if (eventSystem->isPressed(Key::W)) {
 		velocity.y = -speed;
